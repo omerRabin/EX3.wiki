@@ -1,8 +1,13 @@
 Welcome to the EX3 wiki!
-The three main algorithms we used:
+The three main algorithm functions we have created:
 * shortest_path
 * connected_component for a specific node
 * connected_components - all the SCC in the graph
+Our project structure is:
+node + edgeData -> DiGraph -> GraphAlgo
+in Graph algo we implemented Shortest path function that find the shortest path between two node in the graph.\
+SCC that return a list of the strongest connection component that node is exist, and SCC's return all the SCC's in the graph.
+We used dijkstra algorithm to implement shortest path and DFS to implement SCC and SCC's.(The explantaion on the algorithms exist in the readme).
 The algorithms in this project return the same result as the algorithms by networkx library
 
 

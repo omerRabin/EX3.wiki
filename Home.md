@@ -13,6 +13,10 @@ The algorithms in this project return the same result as the algorithms by netwo
 |time for our SCC|	0.000224|	0.003263|	0.21105179|	14.71863422|	58.9559504|	92.33244|
 |time for our shortest path|	0.0004366|	0.003469769|	0.0502527|	0.61245769|	1.33807979|	2.346|
 |time for networkx shortest path|	3.48E-05|	0.00024639|	0.0036285|	0.0852145|	0.2079297|	4.00E-07|
+java time for SCCs|	9.00E-05|	7.30E-04|	0.00389|	0.002802|	0.004876|	0.008307|
+java time for SCC|	2.50E-04|	0.0011|	0.00659|	0.03406|	0.05705|	0.08366|
+java time for shortest path|	1.80E-04|	0.0011|	0.00754|	0.72637|	2.3081|	4.9555|
+
 
 
 ![1](https://user-images.githubusercontent.com/61798552/104633001-33971a80-56a7-11eb-918d-da366bac870b.png)

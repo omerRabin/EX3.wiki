@@ -27,3 +27,8 @@ java time for shortest path|	1.80E-04|	0.0011|	0.00754|	0.72637|	2.3081|	4.9555|
 ![1](https://user-images.githubusercontent.com/61798552/104633001-33971a80-56a7-11eb-918d-da366bac870b.png)
 ![2](https://user-images.githubusercontent.com/61798552/104633006-3560de00-56a7-11eb-9d23-5a8043a2b69b.png)
 ![3](https://user-images.githubusercontent.com/61798552/104633014-36920b00-56a7-11eb-8a24-e85c61e62660.png)
+# computer Details:
+i5 (gen 10-Intel)
+8 GB RAM
+64 bit
+4 proccesors

@@ -15,5 +15,6 @@ The algorithms in this project return the same result as the algorithms by netwo
 |time for networkx shortest path|	3.48E-05|	0.00024639|	0.0036285|	0.0852145|	0.2079297|	4.00E-07|
 
 
-![Time comarison CC](https://user-images.githubusercontent.com/61798552/104630741-d9488a80-56a3-11eb-8ef4-892325a481cb.png)
-![Time comarison SP](https://user-images.githubusercontent.com/61798552/104630746-da79b780-56a3-11eb-866f-176f81d4e933.png)
+![1](https://user-images.githubusercontent.com/61798552/104633001-33971a80-56a7-11eb-918d-da366bac870b.png)
+![2](https://user-images.githubusercontent.com/61798552/104633006-3560de00-56a7-11eb-9d23-5a8043a2b69b.png)
+![3](https://user-images.githubusercontent.com/61798552/104633014-36920b00-56a7-11eb-8a24-e85c61e62660.png)

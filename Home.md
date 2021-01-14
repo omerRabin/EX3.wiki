@@ -1,4 +1,11 @@
 Welcome to the EX3 wiki!
+The three main algorithms we used:
+* shortest_path
+* connected_component for a specific node
+* connected_components - all the SCC in the graph
+The algorithms in this project return the same result as the algorithms by networkx library
+
+
 |	|graph 1|	graph 2|	graph 3|	graph 4|	graph 5|	graph 6|
 |---|---|---|---|---|---|---|
 |time for our SCCs|	0.0005413|	0.00747|	0.5215144|	88.3558539|	755.7723665|	1044.434346|

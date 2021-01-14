@@ -8,3 +8,4 @@ Welcome to the EX3 wiki!
 |time for networkx shortest path|	3.48E-05|	0.00024639|	0.0036285|	0.0852145|	0.2079297|	4.00E-07|
 
 
+![](file:///C:/Users/digorker/Desktop/%D7%A2%D7%91%D7%95%D7%93%D7%95%D7%AA%20%D7%90%D7%9C%D7%93%D7%93/%D7%AA%D7%9B%D7%A0%D7%95%D7%AA%20%D7%9E%D7%95%D7%A0%D7%97%D7%94%20%D7%A2%D7%A6%D7%9E%D7%99%D7%9D/Ex3/Time%20comarison%20SP.png)
